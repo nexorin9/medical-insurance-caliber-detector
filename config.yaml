@@ -1,0 +1,23 @@
+caliber:
+  rules_path: "./data/sample_caliber_rules.json"
+  version: "latest"
+
+field_mapping:
+  config_path: "./data/sample_field_mapping.yaml"
+  version: "v1"
+
+database:
+  sqlite_path: "./data/caliber_detector.db"
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+
+report:
+  output_dir: "./data/reports"
+  default_format: "html"
+
+logging:
+  level: "INFO"
+  audit_log_path: "./data/logs/audit.log"
